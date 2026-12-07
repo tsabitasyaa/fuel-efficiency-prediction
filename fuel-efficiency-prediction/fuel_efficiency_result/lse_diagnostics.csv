@@ -1,2 +1,0 @@
-rank,columns,condition_number,min_singular_value,train_SSE_LSE,train_SSE_initial
-15,15,37.880139045647745,0.36765814995124346,2090.6180254232495,6143.056259112349

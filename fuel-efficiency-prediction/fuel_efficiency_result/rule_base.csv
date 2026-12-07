@@ -1,4 +1,0 @@
-rule,displacement,horsepower,weight,model_year,antecedent,consequent
-R1,Kecil,Rendah,Ringan,Baru,Gaussian spesifik cluster,f1(z)
-R2,Kecil,Rendah,Ringan,Lama,Gaussian spesifik cluster,f2(z)
-R3,Besar,Sedang,Berat,Lama,Gaussian spesifik cluster,f3(z)
